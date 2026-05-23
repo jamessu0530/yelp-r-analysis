@@ -1,0 +1,11 @@
+# R / RStudio
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user/
+
+# macOS
+.DS_Store
+
+# 可選：若不想上傳大型資料集，取消下面註解
+# cleaned_yelp_restaurants.csv
